@@ -44,4 +44,4 @@ app kamu, atau pakai SDK versi source.
 
 ## Pemakaian
 
-API-nya sama dengan versi source. Lihat dokumentasi SDK yang kamu terima dari tim 3Dolphins.
+API-nya sama dengan versi source. Lihat [Dokumentasi 3Dolphins LiveChat iOS](https://3dp-docs-ios.vercel.app/) untuk panduan integrasi dan referensi API.
