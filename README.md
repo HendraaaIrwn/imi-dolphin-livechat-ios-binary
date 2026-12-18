@@ -15,13 +15,13 @@ Repo ini tidak berisi kode sumber. Kamu tidak perlu akses repo privat SDK untuk 
 ### Lewat Xcode
 1. **File → Add Package Dependencies…**
 2. URL: `https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary.git`
-3. Untuk versi beta, pilih aturan **Exact Version** lalu isi `3.0.0-beta.2`.
+3. Untuk versi beta, pilih aturan **Exact Version** lalu isi `3.0.0-beta.3`.
 4. Centang produk `imi-dolphin-livechat-ios`.
 
 ### Lewat `Package.swift`
 ```swift
 dependencies: [
-    .package(url: "https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary.git", exact: "3.0.0-beta.2")
+    .package(url: "https://github.com/HendraaaIrwn/imi-dolphin-livechat-ios-binary.git", exact: "3.0.0-beta.3")
 ],
 targets: [
     .target(
