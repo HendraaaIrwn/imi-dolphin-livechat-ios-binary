@@ -8,8 +8,8 @@
 // commit, lalu buat tag dan release dengan nama yang sama.
 import PackageDescription
 
-let version = "3.0.0-beta.5"
-let checksum = "17e643196c5c4bfba21bb0778028577c957e3794db56a510b3778ff2b65edd5c"
+let version = "3.0.0-beta.6"
+let checksum = "84e4c41d85a0cd0c619c4377768326962a1261eab6e21cd49525bbaad74c84af"
 
 let package = Package(
     name: "imi-dolphin-livechat-ios",
